@@ -1,15 +1,20 @@
 {
-  "name": "agentive",
+  "name": "beagentive",
   "displayName": "Agentive",
-  "version": "1.0.13",
+  "version": "1.0.14",
   "description": "B2B sales research and pipeline workspace — accounts, people, Deal Room, Target ICPs, and selling-profile setup with a live Agentive panel.",
   "author": {
-    "name": "Agentive",
+    "name": "Agentive Inc.",
     "email": "support@beagentive.com",
     "url": "https://beagentive.com"
   },
   "homepage": "https://beagentive.com",
   "repository": "https://github.com/Agentive-Inc/agentive-mcp",
   "license": "MIT",
-  "keywords": ["sales", "b2b", "prospecting", "account research", "pipeline", "icp", "deal room"]
+  "keywords": ["sales", "b2b", "prospecting", "account research", "pipeline", "icp", "deal room"],
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://beagentive.com/faq",
+  "supportUrl": "https://beagentive.com/contact",
+  "privacyPolicyUrl": "https://beagentive.com/privacy",
+  "termsOfServiceUrl": "https://beagentive.com/terms"
 }

@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "agentive": {
+    "beagentive": {
       "type": "http",
       "url": "https://mcp.beagentive.ai/mcp"
     }
