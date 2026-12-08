@@ -1,6 +1,8 @@
-# Agentive MCP
+# Agentive GTM & Revenue Orchestration
 
 Agentive is a B2B sales operations workspace accessible over [MCP](https://modelcontextprotocol.io). Connect any MCP-compatible client to your Agentive account to search accounts and people, review Deal Room opportunities, set up your selling profile and Target ICPs, and open a live Agentive panel beside the chat.
+
+Publisher: **Agentive Inc.** · Product: **GTM & Revenue Orchestration**.
 
 ## Remote MCP server
 
@@ -32,15 +34,13 @@ This package stores nothing on the client machine. Tool calls go to `mcp.beagent
 
 ## Client-specific packaging
 
-The **MCP endpoint and OAuth** are the same for every client. Directory UIs add thin wrappers:
-
 | Surface | What this repo provides |
 | --- | --- |
 | Anthropic directory (plugin bundle) | `.claude-plugin/plugin.json`, `.mcp.json` (`type: http`), `skills/` |
 | Anthropic directory (MCP connector) | Same URL only — submit in the portal; no extra repo files |
 | Other MCP clients | Point the client at the endpoint above |
 
-Do not put client-specific OAuth client IDs or secrets in this repo. Each host supplies its own OAuth client when required.
+Do not put client-specific OAuth client IDs or secrets in this repo.
 
 ## Support
 
